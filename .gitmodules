@@ -13,3 +13,6 @@
 [submodule "render-roulette"]
 	path = render-roulette
 	url = https://github.com/wmodes/render-roulette.git
+[submodule "parchment"]
+	path = parchment
+	url = https://github.com/wmodes/parchment.git

@@ -8,4 +8,6 @@
 - **experiment**: a folder in webexperiments; nothing depends on it.
 - **fledge**: an experiment moving to its own repo and onto the shelf.
 - **stub**: the redirect page left in webexperiments after an experiment fledges.
+- **fork**: a piece that started in someone else's repo, kept under wmodes with our changes
+  on a `modes` branch and tagged `modes-v*`.
 - **backend**: machine endpoints served at modes.io/backend, not visitor-facing pieces.

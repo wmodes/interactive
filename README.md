@@ -32,6 +32,12 @@ on it. When an experiment fledges:
    so there is only ever one copy of the source.
 3. It goes on the shelf here, pinned to its first release tag.
 
+Code that started in someone else's repo comes onto the shelf as a **fork** under wmodes:
+our changes are committed on a `modes` branch (made the fork's default), tagged `modes-v1.0`,
+`modes-v1.1`, and so on, and the fork's README says what it changes. The upstream licence
+stays. A fork is frozen on purpose when something outside modes.io embeds it; pull from
+upstream only after checking everything that embeds it.
+
 ## Pieces
 
 | Piece | Repo | Release |
@@ -41,6 +47,7 @@ on it. When an experiment fledges:
 | wheel-of-programming | [wmodes/wheel-of-programming](https://github.com/wmodes/wheel-of-programming) | v1.1 |
 | ludic-oracle | [wmodes/ludic-oracle](https://github.com/wmodes/ludic-oracle) | v1.0 |
 | render-roulette | [wmodes/render-roulette](https://github.com/wmodes/render-roulette) | v1.0 |
+| parchment | [wmodes/parchment](https://github.com/wmodes/parchment) (fork of curiousdannii/parchment) | modes-v1.0 |
 
 ## Working with the shelf
 

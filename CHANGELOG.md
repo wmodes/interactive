@@ -15,3 +15,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - wheel-of-programming (Wheel of Programming Chance) at v1.0, from wmodes/wheel-of-programming.
 - ludic-oracle (The Ludic Oracle) at v1.0, from wmodes/ludic-oracle.
 - render-roulette (Render Roulette) at v1.0, from wmodes/render-roulette.
+- parchment (Parchment IF player, frozen fork) at modes-v1.0, from wmodes/parchment; restores the Unavoidable Disaster Photopia cover.
+- README and lexicon: the rule for forks of third-party code.
