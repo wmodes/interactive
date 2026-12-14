@@ -1,3 +1,6 @@
 [submodule "clouds"]
 	path = clouds
 	url = https://github.com/wmodes/clouds.git
+[submodule "decision"]
+	path = decision
+	url = https://github.com/wmodes/decision-maker.git

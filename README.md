@@ -37,6 +37,7 @@ on it. When an experiment fledges:
 | Piece | Repo | Release |
 |---|---|---|
 | clouds | [wmodes/clouds](https://github.com/wmodes/clouds) | v1.0 |
+| decision | [wmodes/decision-maker](https://github.com/wmodes/decision-maker) | v1.0 |
 
 ## Working with the shelf
 
