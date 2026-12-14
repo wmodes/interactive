@@ -39,6 +39,8 @@ on it. When an experiment fledges:
 | clouds | [wmodes/clouds](https://github.com/wmodes/clouds) | v1.0 |
 | decision | [wmodes/decision-maker](https://github.com/wmodes/decision-maker) | v1.0 |
 | wheel-of-programming | [wmodes/wheel-of-programming](https://github.com/wmodes/wheel-of-programming) | v1.1 |
+| ludic-oracle | [wmodes/ludic-oracle](https://github.com/wmodes/ludic-oracle) | v1.0 |
+| render-roulette | [wmodes/render-roulette](https://github.com/wmodes/render-roulette) | v1.0 |
 
 ## Working with the shelf
 

@@ -7,3 +7,9 @@
 [submodule "wheel-of-programming"]
 	path = wheel-of-programming
 	url = https://github.com/wmodes/wheel-of-programming.git
+[submodule "ludic-oracle"]
+	path = ludic-oracle
+	url = https://github.com/wmodes/ludic-oracle.git
+[submodule "render-roulette"]
+	path = render-roulette
+	url = https://github.com/wmodes/render-roulette.git

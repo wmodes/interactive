@@ -13,3 +13,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - clouds (Mario Clouds) at v1.0, from wmodes/clouds.
 - decision (The Amazing Decision Maker) at v1.0, from wmodes/decision-maker.
 - wheel-of-programming (Wheel of Programming Chance) at v1.0, from wmodes/wheel-of-programming.
+- ludic-oracle (The Ludic Oracle) at v1.0, from wmodes/ludic-oracle.
+- render-roulette (Render Roulette) at v1.0, from wmodes/render-roulette.
