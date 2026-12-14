@@ -1,0 +1,3 @@
+[submodule "clouds"]
+	path = clouds
+	url = https://github.com/wmodes/clouds.git
