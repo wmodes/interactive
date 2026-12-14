@@ -5,6 +5,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+### Changed
+- wheel-of-programming to v1.1 (new Bad Idea Submission form link).
+
 ### Added
 - The shelf: README with the rule, lexicon, this changelog, and the MIT license.
 - clouds (Mario Clouds) at v1.0, from wmodes/clouds.
