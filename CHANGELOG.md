@@ -6,5 +6,5 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Added
-- The shelf: README with the rule, lexicon, and this changelog.
+- The shelf: README with the rule, lexicon, this changelog, and the MIT license.
 - clouds (Mario Clouds) at v1.0, from wmodes/clouds.

@@ -1,6 +1,12 @@
 # interactive
 
-The shelf for [modes.io/interactive](https://modes.io/interactive/).
+The interactive works on [modes.io](https://modes.io), the portfolio of artist and educator
+Wes Modes: small games, toys, generators and tools that run in the browser. Each one is served
+at `https://modes.io/interactive/<name>/` and usually presented inside a portfolio post.
+
+This repo is the **shelf**: it gathers those works in one place, records exactly which version
+of each is live, and is what the server deploys from. The works themselves live in their own
+repos; this one only points to them.
 
 ## The rule
 
@@ -53,3 +59,8 @@ Add a piece:
     git commit -m "Add <name> at <tag>"
 
 See [LEXICON.md](LEXICON.md) for the words used here and [CHANGELOG.md](CHANGELOG.md) for history.
+
+## License
+
+The shelf itself is released under the [MIT License](LICENSE). Each piece carries its own
+license in its own repo.
