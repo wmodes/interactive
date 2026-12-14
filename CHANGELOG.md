@@ -9,3 +9,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The shelf: README with the rule, lexicon, this changelog, and the MIT license.
 - clouds (Mario Clouds) at v1.0, from wmodes/clouds.
 - decision (The Amazing Decision Maker) at v1.0, from wmodes/decision-maker.
+- wheel-of-programming (Wheel of Programming Chance) at v1.0, from wmodes/wheel-of-programming.

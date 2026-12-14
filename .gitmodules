@@ -4,3 +4,6 @@
 [submodule "decision"]
 	path = decision
 	url = https://github.com/wmodes/decision-maker.git
+[submodule "wheel-of-programming"]
+	path = wheel-of-programming
+	url = https://github.com/wmodes/wheel-of-programming.git
