@@ -48,6 +48,7 @@ upstream only after checking everything that embeds it.
 | ludic-oracle | [wmodes/ludic-oracle](https://github.com/wmodes/ludic-oracle) | v1.0 |
 | render-roulette | [wmodes/render-roulette](https://github.com/wmodes/render-roulette) | v1.0 |
 | parchment | [wmodes/parchment](https://github.com/wmodes/parchment) (fork of curiousdannii/parchment) | modes-v1.0 |
+| asteroids | [wmodes/asteroids](https://github.com/wmodes/asteroids) (fork of jphamilton/asteroids) | modes-v1.0 |
 
 ## Working with the shelf
 

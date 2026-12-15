@@ -16,3 +16,6 @@
 [submodule "parchment"]
 	path = parchment
 	url = https://github.com/wmodes/parchment.git
+[submodule "asteroids"]
+	path = asteroids
+	url = https://github.com/wmodes/asteroids.git
