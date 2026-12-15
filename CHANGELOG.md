@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - wheel-of-programming to v1.1 (new Bad Idea Submission form link).
+- wheel-of-programming to v1.2 (no longer redirects to its post when opened full screen).
 
 ### Added
 - The shelf: README with the rule, lexicon, this changelog, and the MIT license.
