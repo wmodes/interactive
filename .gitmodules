@@ -19,3 +19,6 @@
 [submodule "asteroids"]
 	path = asteroids
 	url = https://github.com/wmodes/asteroids.git
+[submodule "vinyl"]
+	path = vinyl
+	url = https://github.com/wmodes/vinyl.git

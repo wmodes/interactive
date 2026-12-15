@@ -18,3 +18,4 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - parchment (Parchment IF player, frozen fork) at modes-v1.0, from wmodes/parchment; restores the Unavoidable Disaster Photopia cover.
 - README and lexicon: the rule for forks of third-party code.
 - asteroids (jphamilton's Asteroids, frozen fork, fire on SHIFT) at modes-v1.0, from wmodes/asteroids; embedded by the Unavoidable Disaster October 2020 cover.
+- vinyl (Spotify Vinyl) at v1.0, from wmodes/vinyl. Known issue: Spotify sign-in is broken until the PKCE rewrite.
