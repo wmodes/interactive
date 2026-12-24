@@ -71,6 +71,41 @@ Add a piece:
     git add .gitmodules <name>
     git commit -m "Add <name> at <tag>"
 
+## Deploying to modes.io
+
+modes.io serves this repo from a checkout on the web server (web1.wmod.es), at
+`/srv/data/web/vhosts/modes.io/htdocs/interactive`, owned by the site user `wp-modesio`.
+A deploy is a `git pull` there; nothing else changes on the server.
+
+1. Release the piece in its own repo: tests pass, CHANGELOG entry, `git tag -a vX.Y`, push
+   the branch and the tag. (A piece's github.io site updates from its own default branch; the
+   shelf does not.)
+2. Move the piece here (see "Move a piece to a new release" above), update its row in the
+   Pieces table and add a line under `## [Unreleased]` in CHANGELOG.md, commit, push.
+3. Pull on the server. This needs SSH access to web1.wmod.es as `debian` (SSH key; `sudo` to the
+   site user needs no password). If you have no access, ask Wes to run it:
+
+       ssh debian@web1.wmod.es 'D=/srv/data/web/vhosts/modes.io/htdocs/interactive
+       sudo -u wp-modesio -H git -C $D pull -q --recurse-submodules </dev/null
+       sudo -u wp-modesio -H git -C $D submodule update --init -q </dev/null
+       sudo -u wp-modesio -H git -C $D/<name> describe --tags'
+
+   The last line prints the tag now served. (`ls` on that folder as `debian` is refused; that
+   is expected.)
+4. Check from outside: `https://modes.io/interactive/<name>/` loads and serves the new files
+   (for example `curl -s https://modes.io/interactive/<name>/<a changed file> | head`).
+
+Don't:
+
+- edit, copy (scp, rsync) or delete files on the server: every change goes through git;
+- pin a submodule to a branch instead of a tag;
+- run `du`, `find` or `grep -r` on the server (it hosts several sites and is slow to scan);
+- move or remove a piece without first searching every site on web1 for pages that embed it
+  (Unavoidable Disaster embeds parchment and asteroids).
+
+WordPress posts only link to `https://modes.io/interactive/<name>/`, so a deploy never needs a
+post edit.
+
 See [LEXICON.md](LEXICON.md) for the words used here and [CHANGELOG.md](CHANGELOG.md) for history.
 
 ## License

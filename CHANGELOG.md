@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - vinyl to v1.3 (sign-in inside the player, a Spotify-style shelf and turntable card, search without singles).
 
 ### Added
+- README: how to deploy to modes.io (the server pull, the check, and what not to do).
 - The shelf: README with the rule, lexicon, this changelog, and the MIT license.
 - clouds (Mario Clouds) at v1.0, from wmodes/clouds.
 - decision (The Amazing Decision Maker) at v1.0, from wmodes/decision-maker.
