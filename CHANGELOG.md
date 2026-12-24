@@ -15,6 +15,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - vinyl to v1.4.1 (link previews with the tagline and a new card; the side panel's buttons in one line).
 - vinyl to v1.4.2 (the debug log says why requests fail).
 - vinyl to v1.5 (the app is called Vinyl, with a new logo; Spotify's rules keep "Spotify" out of an app's name).
+- vinyl to v1.5.1 (the logo's word is smaller).
 
 ### Added
 - README: how to deploy to modes.io (the server pull, the check, and what not to do).
