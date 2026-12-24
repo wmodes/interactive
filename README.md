@@ -49,7 +49,7 @@ upstream only after checking everything that embeds it.
 | render-roulette | [wmodes/render-roulette](https://github.com/wmodes/render-roulette) | v1.0 |
 | parchment | [wmodes/parchment](https://github.com/wmodes/parchment) (fork of curiousdannii/parchment) | modes-v1.0 |
 | asteroids | [wmodes/asteroids](https://github.com/wmodes/asteroids) (fork of jphamilton/asteroids) | modes-v1.0 |
-| vinyl | [wmodes/vinyl](https://github.com/wmodes/vinyl) | v1.5.1 |
+| vinyl | [wmodes/vinyl](https://github.com/wmodes/vinyl) | v1.5.2 |
 
 ## Working with the shelf
 
