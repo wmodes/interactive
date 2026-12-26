@@ -42,7 +42,7 @@ upstream only after checking everything that embeds it.
 
 | Piece | Repo | Release |
 |---|---|---|
-| clouds | [wmodes/clouds](https://github.com/wmodes/clouds) | v1.0 |
+| clouds | [wmodes/clouds](https://github.com/wmodes/clouds) | v1.1 |
 | decision | [wmodes/decision-maker](https://github.com/wmodes/decision-maker) | v1.0 |
 | wheel-of-programming | [wmodes/wheel-of-programming](https://github.com/wmodes/wheel-of-programming) | v1.2 |
 | ludic-oracle | [wmodes/ludic-oracle](https://github.com/wmodes/ludic-oracle) | v1.0 |

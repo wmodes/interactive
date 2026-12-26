@@ -6,6 +6,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## [Unreleased]
 
 ### Changed
+- clouds to v1.1 (the artist's name spelled right: Cory Arcangel).
 - wheel-of-programming to v1.1 (new Bad Idea Submission form link).
 - wheel-of-programming to v1.2 (no longer redirects to its post when opened full screen).
 - vinyl to v1.1 (Spotify sign-in works again, with PKCE).
