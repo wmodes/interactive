@@ -22,6 +22,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - vinyl to v1.6.0 (recommended albums on the home page, picked from what you play).
 - vinyl to v1.7.0 (records are turned over at the end of a side, and albums of two or more records change records).
 - vinyl to v1.7.1 (a record comes in wearing its own label, not the last one's).
+- vinyl to v1.8.0 (the needle follows music paused or started from your phone).
 
 ### Added
 - README: how to deploy to modes.io (the server pull, the check, and what not to do).
