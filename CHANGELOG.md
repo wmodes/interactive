@@ -19,6 +19,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - vinyl to v1.5.1 (the logo's word is smaller).
 - vinyl to v1.5.2 (Spotify's logo on the turntable card, linking to the album on Spotify).
 - vinyl to v1.5.3 (a shorter welcome that fits phones).
+- vinyl to v1.6.0 (recommended albums on the home page, picked from what you play).
 
 ### Added
 - README: how to deploy to modes.io (the server pull, the check, and what not to do).
